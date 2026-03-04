@@ -19,20 +19,14 @@ fun main() {
             it.contains("2025")
         },
 
-        Requisito("Deve conter pelo menos um emoji") {
-            it.any { c ->
-                Character.getType(c) == Character.SURROGATE.toInt()
-            }
+
+        Requisito("Deve conter o melhor time do sul escrito em letra maiúscula") {
+            it.contains("INTERNACIONAL")
         },
 
-        Requisito("Deve conter o melhor time do sul") {
-            it.contains("Internacional")
-
+        Requisito("Deve conter a ultima letra do nome do programador que criou esse sistema em minúsculo") {
+            it.contains("o")
         },
-
-        Requisito ("Deve conter a ultima letra do nome do programador que criou esse sistema") {
-            it.contains("o",)
-        }
 
     )
 
